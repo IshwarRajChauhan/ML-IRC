@@ -66,12 +66,6 @@ ML-IRC/
 - **Data leakage**: test information leaking into training.
 - **Curse of dimensionality**: too many features make data sparse.
 
-## Evaluation Metrics
-
-- **Regression**: MAE, MSE, RMSE, R²
-- **Classification**: Accuracy, Precision, Recall, F1, ROC-AUC, Confusion Matrix
-- **Cross-validation**: k-fold splitting to estimate generalization.
-
 ## Typical Workflow
 
 1. Define the problem
